@@ -1,18 +1,22 @@
-# Hi, I'm Madhan Kandula 👋
+# Madhan Kandula
 
-**Founder & CEO at [Aventra.AI](https://aventrainc.ai)** · AI Business Leader · Hyderabad, India
+**Founder & CEO, [Aventra.AI](https://aventrainc.ai)** · Hyderabad, India
 
-I help organizations speed up their AI transformation through AI consulting,
-engineering and talent solutions, turning business challenges into practical,
-scalable AI products.
+I help enterprises move from AI ambition to production, combining AI consulting, engineering and specialist talent to turn business challenges into practical, scalable AI products.
 
-## 🚀 What I work on
-- **Generative AI & AI agents:** AI-driven applications and intelligent digital products
-- **Enterprise AI & automation:** strategy, implementation and responsible adoption
-- **Technology talent:** high-performing AI, data and software engineering teams
-- **Digital transformation:** partnering with enterprises, system integrators and technology partners
+With 12+ years across enterprise cloud operations, technology sales and executive leadership, I bring both the technical depth and the commercial perspective that AI programs need to deliver real results.
 
-## 🧭 Experience
+---
+
+### What I focus on
+
+- **Generative AI & AI Agents** — AI-driven applications and intelligent digital products
+- **Enterprise AI & Automation** — strategy, implementation and responsible adoption at scale
+- **AI & Engineering Talent** — high-performing AI, data and software engineering teams
+- **Digital Transformation** — partnerships with enterprises, system integrators and technology vendors
+
+### Career
+
 | Role | Organization | Period |
 |---|---|---|
 | Founder & CEO | Aventra.AI | Aug 2026 – Present |
@@ -20,13 +24,14 @@ scalable AI products.
 | Director of Sales & Business Development | Adroit Innovative Solutions Inc | May 2022 – Sep 2025 |
 | Oracle Cloud Administrator | Oracle | Oct 2014 – Sep 2022 |
 
-## 🛠️ Focus areas
-`AI` `Generative AI` `AI Agents` `Cloud` `Data Engineering` `Cybersecurity`
-`Enterprise Applications` `Oracle Cloud` `Oracle E-Business Suite`
+### Expertise
 
-## 🤝 Let's connect
-I'm always happy to talk with founders, CIOs, CTOs, technology partners and
-investors about AI, digital transformation and enterprise talent.
+`Generative AI` `AI Agents` `Enterprise AI Strategy` `Cloud` `Data Engineering` `Cybersecurity` `Oracle Cloud` `Oracle E-Business Suite` `Enterprise Applications`
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Madhan%20Kandula-0A66C2?logo=linkedin)](https://www.linkedin.com/in/madhan-kandula-225319261/)
-[![Email](https://img.shields.io/badge/Email-madhan%40aventrainc.ai-D14836?logo=gmail&logoColor=white)](mailto:madhan@aventrainc.ai)
+### Get in touch
+
+Open to conversations with founders, CIOs, CTOs, technology partners and investors.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Madhan%20Kandula-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/madhan-kandula-225319261)
+[![Website](https://img.shields.io/badge/Website-aventrainc.ai-111111?style=for-the-badge&logo=googlechrome&logoColor=white)](https://aventrainc.ai)
+[![Email](https://img.shields.io/badge/Email-madhan%40aventrainc.ai-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:madhan@aventrainc.ai)
